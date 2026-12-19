@@ -3,7 +3,7 @@
  * Plugin Name:       Lean Mail
  * Plugin URI:        https://github.com/erikkubica/lean-mail
  * Description:       Sends all WordPress email through SMTP or an email API (Resend, Postmark, SendGrid, Mailgun, Brevo, Amazon SES, Mailjet, SparkPost), with an optional fallback provider and a lean email log.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            Erik Kubica NetLime
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LEAN_MAIL_VERSION', '1.0.0' );
+define( 'LEAN_MAIL_VERSION', '1.1.0' );
 define( 'LEAN_MAIL_FILE', __FILE__ );
 
 spl_autoload_register(

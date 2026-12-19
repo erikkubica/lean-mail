@@ -4,7 +4,7 @@ Tags: smtp, email, resend, postmark, email log
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -112,6 +112,12 @@ If you change the salts, saved keys can no longer be decrypted: the settings scr
 Yes. WooCommerce sets its own sender; enable "Force from email" to replace it with yours.
 
 == Changelog ==
+
+= 1.1.0 =
+* Settings split into Sender, Delivery, Fallback, Test and Log tabs; only the selected provider's fields are shown.
+* Credentials saved in the database are encrypted (AES-256-GCM, keyed from the WordPress salts).
+* Compact email view with a sidebar for Resend and Delete.
+* Translations for 17 locales.
 
 = 1.0.0 =
 * Settings show only the selected provider and fallback; log options only when logging is on.

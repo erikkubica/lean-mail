@@ -1,0 +1,605 @@
+# Copyright (C) 2026 Erik Kubica NetLime
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Lean Mail 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/erikkubica/lean-mail/issues\n"
+"POT-Creation-Date: 2026-12-19T18:28:46+01:00\n"
+"PO-Revision-Date: 2026-12-19 12:00+0100\n"
+"Last-Translator: Erik Kubica NetLime\n"
+"Language-Team: Czech\n"
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Domain: lean-mail\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: lean-mail.php:3
+msgid "Lean Mail"
+msgstr "Lean Mail"
+
+#. Plugin URI of the plugin
+#: lean-mail.php:4
+msgid "https://github.com/erikkubica/lean-mail"
+msgstr "https://github.com/erikkubica/lean-mail"
+
+#. Description of the plugin
+#: lean-mail.php:5
+msgid ""
+"Sends all WordPress email through SMTP or an email API (Resend, Postmark, "
+"SendGrid, Mailgun, Brevo, Amazon SES, Mailjet, SparkPost), with an optional "
+"fallback provider and a lean email log."
+msgstr ""
+"Odesílá veškeré e-maily WordPressu přes SMTP nebo e-mailové API (Resend, "
+"Postmark, SendGrid, Mailgun, Brevo, Amazon SES, Mailjet, SparkPost) s "
+"volitelným záložním poskytovatelem a úsporným záznamem e-mailů."
+
+#. Author of the plugin
+#: lean-mail.php:9
+msgid "Erik Kubica NetLime"
+msgstr "Erik Kubica NetLime"
+
+#. Author URI of the plugin
+#: lean-mail.php:10
+msgid "https://erik-kubica.dev"
+msgstr "https://erik-kubica.dev"
+
+#: includes/class-admin.php:45 includes/class-admin.php:454
+msgid "Mail"
+msgstr "E-mail"
+
+#: includes/class-admin.php:56
+msgid "Settings"
+msgstr "Nastavení"
+
+#: includes/class-admin.php:85
+msgid "From email"
+msgstr "E-mail odesílatele"
+
+#: includes/class-admin.php:85
+msgid ""
+"Replaces the WordPress default (wordpress@…). Plugins that set their own "
+"sender keep it unless forced."
+msgstr ""
+"Nahrazuje výchozí adresu WordPressu (wordpress@…). Pluginy, které si "
+"nastavují vlastního odesílatele, si ho ponechají, pokud není vynucen."
+
+#: includes/class-admin.php:86
+msgid "Force from email"
+msgstr "Vynutit e-mail odesílatele"
+
+#: includes/class-admin.php:86
+msgid ""
+"Always use this address, even when a plugin such as WooCommerce sets its own."
+msgstr ""
+"Vždy použít tuto adresu, i když plugin jako WooCommerce nastaví vlastní."
+
+#: includes/class-admin.php:87
+msgid "From name"
+msgstr "Jméno odesílatele"
+
+#: includes/class-admin.php:88
+msgid "Force from name"
+msgstr "Vynutit jméno odesílatele"
+
+#: includes/class-admin.php:88
+msgid "Always use this name."
+msgstr "Vždy použít toto jméno."
+
+#: includes/class-admin.php:89
+msgid "Return path"
+msgstr "Return-Path"
+
+#: includes/class-admin.php:89
+msgid "Send bounces to the From address (SMTP)."
+msgstr "Posílat nedoručené zprávy na adresu odesílatele (SMTP)."
+
+#: includes/class-admin.php:94
+msgid "Send with"
+msgstr "Odesílat přes"
+
+#: includes/class-admin.php:98
+msgid "Fallback provider"
+msgstr "Záložní poskytovatel"
+
+#: includes/class-admin.php:98
+msgid "— None —"
+msgstr "— Žádný —"
+
+#: includes/class-admin.php:98
+msgid "Used only when the main provider fails to send an email."
+msgstr ""
+"Použije se pouze tehdy, když hlavní poskytovatel nedokáže e-mail odeslat."
+
+#: includes/class-admin.php:103
+msgid "Log email"
+msgstr "Zaznamenávat e-maily"
+
+#: includes/class-admin.php:103
+msgid "Keep a log of every email sent."
+msgstr "Uchovávat záznam o každém odeslaném e-mailu."
+
+#: includes/class-admin.php:104
+msgid "Keep log for"
+msgstr "Doba uchování záznamu"
+
+#: includes/class-admin.php:104
+msgid "Days. 0 keeps the log forever."
+msgstr "Dny. Při 0 se záznam uchovává navždy."
+
+#: includes/class-admin.php:105
+msgid "Store message bodies"
+msgstr "Ukládat obsah zpráv"
+
+#: includes/class-admin.php:105
+msgid "Needed to view and resend emails. Attachments are never stored."
+msgstr ""
+"Potřebné pro zobrazení a opětovné odeslání e-mailů. Přílohy se nikdy "
+"neukládají."
+
+#. translators: %s: constant name.
+#: includes/class-admin.php:241
+#, php-format
+msgid "Set in wp-config.php (%s)."
+msgstr "Nastaveno ve wp-config.php (%s)."
+
+#: includes/class-admin.php:269
+msgid "••••• saved"
+msgstr "••••• uloženo"
+
+#: includes/class-admin.php:272
+msgid "Remove"
+msgstr "Odebrat"
+
+#: includes/class-admin.php:273
+msgid "Stored encrypted. Leave blank to keep it."
+msgstr "Uloženo šifrovaně. Pokud chcete hodnotu ponechat, nechte pole prázdné."
+
+#. translators: %s: constant name.
+#: includes/class-admin.php:290
+#, php-format
+msgid "Defined by %s in wp-config.php."
+msgstr "Definováno konstantou %s ve wp-config.php."
+
+#: includes/class-admin.php:441
+msgid "Sender"
+msgstr "Odesílatel"
+
+#: includes/class-admin.php:442
+msgid "Delivery"
+msgstr "Doručování"
+
+#: includes/class-admin.php:443
+msgid "Fallback"
+msgstr "Záloha"
+
+#: includes/class-admin.php:444
+msgid "Test"
+msgstr "Test"
+
+#: includes/class-admin.php:445
+msgid "Log"
+msgstr "Záznam"
+
+#: includes/class-admin.php:456 includes/class-admin.php:576
+msgid "Back to the email log"
+msgstr "Zpět na záznam e-mailů"
+
+#: includes/class-admin.php:498
+msgid ""
+"Some saved credentials can no longer be decrypted (the WordPress salts "
+"changed). Enter them again below."
+msgstr ""
+"Některé uložené přihlašovací údaje už nelze dešifrovat (změnily se salt "
+"klíče WordPressu). Zadejte je znovu níže."
+
+#: includes/class-admin.php:501
+msgid ""
+"OpenSSL is not available, so saved credentials are only obfuscated, not "
+"encrypted. Prefer defining them as constants in wp-config.php."
+msgstr ""
+"OpenSSL není k dispozici, proto jsou uložené přihlašovací údaje pouze "
+"zamaskované, nikoli zašifrované. Doporučujeme je definovat jako konstanty ve "
+"wp-config.php."
+
+#: includes/class-admin.php:507
+msgid ""
+"Delivery is disabled by LEAN_MAIL_DISABLE_DELIVERY: email is logged but not "
+"sent."
+msgstr ""
+"Doručování je vypnuto konstantou LEAN_MAIL_DISABLE_DELIVERY: e-maily se "
+"zaznamenávají, ale neodesílají."
+
+#: includes/class-admin.php:512
+msgid ""
+"Email is sent with PHP mail(), which often ends up in spam or is not "
+"delivered at all. Choose an SMTP server or an email API on the Delivery tab."
+msgstr ""
+"E-maily se odesílají přes PHP mail(), takže často skončí ve spamu nebo se "
+"vůbec nedoručí. Na kartě Doručování vyberte SMTP server nebo e-mailové API."
+
+#. translators: %s: provider name.
+#: includes/class-admin.php:515
+#, php-format
+msgid "%s is missing required settings; email will not be sent through it."
+msgstr ""
+"Poskytovateli %s chybí povinná nastavení; e-maily přes něj nebudou odeslány."
+
+#: includes/class-admin.php:540
+msgid "Send to"
+msgstr "Odeslat na"
+
+#: includes/class-admin.php:542
+msgid "Sends a short email with the saved settings."
+msgstr "Odešle krátký e-mail s uloženým nastavením."
+
+#: includes/class-admin.php:543
+msgid "Send test email"
+msgstr "Odeslat testovací e-mail"
+
+#: includes/class-admin.php:559
+msgid "Search emails"
+msgstr "Hledat e-maily"
+
+#: includes/class-admin.php:563
+msgid "Log settings"
+msgstr "Nastavení záznamu"
+
+#: includes/class-admin.php:576
+msgid "This email no longer exists."
+msgstr "Tento e-mail už neexistuje."
+
+#: includes/class-admin.php:586 includes/class-log-table.php:160
+msgid "(no subject)"
+msgstr "(bez předmětu)"
+
+#: includes/class-admin.php:591
+msgid "The message body was not stored."
+msgstr "Obsah zprávy nebyl uložen."
+
+#: includes/class-admin.php:594
+msgid "Message"
+msgstr "Zpráva"
+
+#: includes/class-admin.php:598
+msgid "Headers"
+msgstr "Hlavičky"
+
+#: includes/class-admin.php:603 includes/class-admin.php:617
+#: includes/class-log-table.php:45 includes/class-log.php:265
+msgid "Status"
+msgstr "Stav"
+
+#: includes/class-admin.php:604 includes/class-log.php:125
+msgid "Sent"
+msgstr "Odesláno"
+
+#: includes/class-admin.php:605 includes/class-log-table.php:44
+msgid "Provider"
+msgstr "Poskytovatel"
+
+#: includes/class-admin.php:606 includes/class-log-table.php:43
+#: includes/class-log.php:261
+msgid "To"
+msgstr "Komu"
+
+#: includes/class-admin.php:609
+msgid "Attachments"
+msgstr "Přílohy"
+
+#: includes/class-admin.php:611
+msgid "Email"
+msgstr "E-mail"
+
+#: includes/class-admin.php:622 includes/class-log-table.php:99
+#: includes/class-log-table.php:158
+msgid "Delete"
+msgstr "Smazat"
+
+#: includes/class-admin.php:624 includes/class-log-table.php:156
+msgctxt "action: send the email again"
+msgid "Resend"
+msgstr "Odeslat znovu"
+
+#: includes/class-admin.php:629
+msgid "Resending does not include attachments."
+msgstr "Při opětovném odeslání se přílohy nepřikládají."
+
+#: includes/class-admin.php:654
+msgid "Enter a valid email address."
+msgstr "Zadejte platnou e-mailovou adresu."
+
+#. translators: %s: site name.
+#: includes/class-admin.php:658
+#, php-format
+msgid "Test email from %s"
+msgstr "Testovací e-mail z webu %s"
+
+#: includes/class-admin.php:659
+msgid ""
+"This is a test email sent by Lean Mail. If you can read it, email delivery "
+"works."
+msgstr ""
+"Toto je testovací e-mail odeslaný pluginem Lean Mail. Pokud ho čtete, "
+"doručování e-mailů funguje."
+
+#. translators: %s: recipient.
+#: includes/class-admin.php:675
+#, php-format
+msgid "Email to %s was logged but not sent: delivery is disabled."
+msgstr "E-mail pro %s byl zaznamenán, ale neodeslán: doručování je vypnuto."
+
+#. translators: 1: recipient, 2: provider name.
+#: includes/class-admin.php:680
+#, php-format
+msgid "Email sent to %1$s via %2$s."
+msgstr "E-mail byl odeslán na %1$s přes %2$s."
+
+#. translators: %s: error message.
+#: includes/class-admin.php:683
+#, php-format
+msgid "Sending failed: %s"
+msgstr "Odeslání selhalo: %s"
+
+#: includes/class-admin.php:683 includes/class-result.php:59
+msgid "Unknown error."
+msgstr "Neznámá chyba."
+
+#: includes/class-admin.php:694
+msgid "This email cannot be resent: its body was not stored."
+msgstr "Tento e-mail nelze odeslat znovu: jeho obsah nebyl uložen."
+
+#. translators: %d: number of emails.
+#: includes/class-admin.php:717
+#, php-format
+msgid "%d email deleted."
+msgid_plural "%d emails deleted."
+msgstr[0] "%d e-mail byl smazán."
+msgstr[1] "%d e-maily byly smazány."
+msgstr[2] "%d e-mailů bylo smazáno."
+
+#: includes/class-admin.php:727
+msgid "Sorry, you are not allowed to do that."
+msgstr "Omlouváme se, ale k této akci nemáte oprávnění."
+
+#: includes/class-log-table.php:42 includes/class-log.php:257
+msgid "Subject"
+msgstr "Předmět"
+
+#: includes/class-log-table.php:46 includes/class-log.php:253
+msgid "Date"
+msgstr "Datum"
+
+#: includes/class-log-table.php:59
+msgid "All"
+msgstr "Vše"
+
+#: includes/class-log-table.php:128
+msgid "No emails logged yet."
+msgstr "Zatím nebyly zaznamenány žádné e-maily."
+
+#: includes/class-log-table.php:154
+msgid "View"
+msgstr "Zobrazit"
+
+#: includes/class-log.php:126
+msgid "Failed"
+msgstr "Selhalo"
+
+#: includes/class-log.php:127
+msgid "Not sent (delivery disabled)"
+msgstr "Neodesláno (doručování vypnuto)"
+
+#: includes/class-log.php:249 includes/class-plugin.php:324
+#: includes/class-plugin.php:338
+msgid "Email log"
+msgstr "Záznam e-mailů"
+
+#. translators: %s: provider name.
+#: includes/class-plugin.php:150
+#, php-format
+msgid "%s (fallback)"
+msgstr "%s (záloha)"
+
+#: includes/class-plugin.php:190
+msgid "Delivery is disabled (LEAN_MAIL_DISABLE_DELIVERY)."
+msgstr "Doručování je vypnuto (LEAN_MAIL_DISABLE_DELIVERY)."
+
+#. translators: %s: provider ID.
+#: includes/class-plugin.php:208
+#, php-format
+msgid "Unknown provider \"%s\"."
+msgstr "Neznámý poskytovatel „%s“."
+
+#: includes/class-plugin.php:212
+msgid "not configured."
+msgstr "není nastaven."
+
+#. translators: 1: HTTP status code, 2: error message from the API.
+#: includes/class-provider.php:165
+#, php-format
+msgid "HTTP %1$d: %2$s"
+msgstr "HTTP %1$d: %2$s"
+
+#: includes/providers/class-brevo.php:36
+msgid "Brevo"
+msgstr "Brevo"
+
+#. translators: %s: link to the provider's dashboard.
+#: includes/providers/class-brevo.php:46
+#: includes/providers/class-mailgun.php:47
+#: includes/providers/class-postmark.php:46
+#: includes/providers/class-resend.php:46
+#: includes/providers/class-sendgrid.php:46
+#, php-format
+msgid "Create an API key at %s."
+msgstr "API klíč vytvoříte na %s."
+
+#: includes/providers/class-brevo.php:57
+#: includes/providers/class-mailgun.php:58
+#: includes/providers/class-mailjet.php:57
+#: includes/providers/class-resend.php:57
+#: includes/providers/class-sendgrid.php:57
+#: includes/providers/class-sparkpost.php:56
+msgid "API key"
+msgstr "API klíč"
+
+#: includes/providers/class-mail.php:37
+msgid "PHP mail() (WordPress default)"
+msgstr "PHP mail() (výchozí ve WordPressu)"
+
+#: includes/providers/class-mailgun.php:37
+msgid "Mailgun"
+msgstr "Mailgun"
+
+#: includes/providers/class-mailgun.php:65
+msgid "Sending domain"
+msgstr "Odesílací doména"
+
+#: includes/providers/class-mailgun.php:68
+msgid "For example mg.example.com."
+msgstr "Například mg.example.com."
+
+#: includes/providers/class-mailgun.php:71
+#: includes/providers/class-sendgrid.php:64 includes/providers/class-ses.php:66
+#: includes/providers/class-sparkpost.php:63
+msgid "Region"
+msgstr "Region"
+
+#: includes/providers/class-mailgun.php:76
+#: includes/providers/class-sparkpost.php:68
+msgid "US"
+msgstr "USA"
+
+#: includes/providers/class-mailgun.php:77
+#: includes/providers/class-sparkpost.php:69
+msgid "EU"
+msgstr "EU"
+
+#: includes/providers/class-mailjet.php:36
+msgid "Mailjet"
+msgstr "Mailjet"
+
+#. translators: %s: link to the provider's dashboard.
+#: includes/providers/class-mailjet.php:46
+#, php-format
+msgid "Find your API key and secret key at %s."
+msgstr "API klíč a tajný klíč najdete na %s."
+
+#: includes/providers/class-mailjet.php:62
+msgid "Secret key"
+msgstr "Tajný klíč"
+
+#: includes/providers/class-postmark.php:36
+msgid "Postmark"
+msgstr "Postmark"
+
+#: includes/providers/class-postmark.php:57
+msgid "Server API token"
+msgstr "Serverový API token"
+
+#: includes/providers/class-postmark.php:64
+msgid "Message stream"
+msgstr "Message stream"
+
+#: includes/providers/class-postmark.php:65
+msgid "Optional. Defaults to \"outbound\" (transactional)."
+msgstr "Volitelné. Výchozí je „outbound“ (transakční)."
+
+#: includes/providers/class-resend.php:36
+msgid "Resend"
+msgstr "Resend"
+
+#: includes/providers/class-sendgrid.php:36
+msgid "SendGrid"
+msgstr "SendGrid"
+
+#: includes/providers/class-sendgrid.php:69
+msgid "Global"
+msgstr "Globální"
+
+#: includes/providers/class-sendgrid.php:70
+msgid "EU (regional subuser)"
+msgstr "EU (regionální subuser)"
+
+#: includes/providers/class-ses.php:36
+msgid "Amazon SES"
+msgstr "Amazon SES"
+
+#: includes/providers/class-ses.php:45
+msgid ""
+"Use an IAM access key allowed to call ses:SendEmail (and ses:SendRawEmail)."
+msgstr ""
+"Použijte přístupový klíč IAM s oprávněním volat ses:SendEmail (a "
+"ses:SendRawEmail)."
+
+#: includes/providers/class-ses.php:56
+msgid "Access key ID"
+msgstr "ID přístupového klíče"
+
+#: includes/providers/class-ses.php:60
+msgid "Secret access key"
+msgstr "Tajný přístupový klíč"
+
+#: includes/providers/class-ses.php:70
+msgid "For example eu-central-1."
+msgstr "Například eu-central-1."
+
+#: includes/providers/class-smtp.php:38
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/providers/class-smtp.php:49
+msgid "Host"
+msgstr "Server"
+
+#: includes/providers/class-smtp.php:53
+msgid "Port"
+msgstr "Port"
+
+#: includes/providers/class-smtp.php:58
+msgid "Encryption"
+msgstr "Šifrování"
+
+#: includes/providers/class-smtp.php:62
+msgid "None"
+msgstr "Žádné"
+
+#: includes/providers/class-smtp.php:63
+msgid "SSL (usually port 465)"
+msgstr "SSL (obvykle port 465)"
+
+#: includes/providers/class-smtp.php:64
+msgid "STARTTLS (usually port 587)"
+msgstr "STARTTLS (obvykle port 587)"
+
+#: includes/providers/class-smtp.php:68
+msgid "Auto TLS"
+msgstr "Automatické TLS"
+
+#: includes/providers/class-smtp.php:71
+msgid "With encryption \"None\", upgrade to TLS when the server offers it."
+msgstr "Při šifrování „Žádné“ přejít na TLS, pokud ho server nabízí."
+
+#: includes/providers/class-smtp.php:74
+msgid "Authentication"
+msgstr "Ověření"
+
+#: includes/providers/class-smtp.php:78
+msgid "Username"
+msgstr "Uživatelské jméno"
+
+#: includes/providers/class-smtp.php:80
+msgid "Password"
+msgstr "Heslo"
+
+#: includes/providers/class-sparkpost.php:36
+msgid "SparkPost"
+msgstr "SparkPost"
+
+#: includes/providers/class-sparkpost.php:45
+msgid "Use an API key with the \"Transmissions: Read/Write\" permission."
+msgstr "Použijte API klíč s oprávněním „Transmissions: Read/Write“."

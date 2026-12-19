@@ -621,7 +621,7 @@ final class Admin {
 		echo '</div></div>';
 		echo '<div id="major-publishing-actions"><div id="delete-action"><a class="submitdelete deletion" href="' . esc_url( self::action_url( 'delete', $row->id ) ) . '">' . esc_html__( 'Delete', 'lean-mail' ) . '</a></div>';
 		if ( '' !== $row->body ) {
-			echo '<div id="publishing-action"><a class="button button-primary" href="' . esc_url( self::action_url( 'resend', $row->id ) ) . '">' . esc_html__( 'Resend', 'lean-mail' ) . '</a></div>';
+			echo '<div id="publishing-action"><a class="button button-primary" href="' . esc_url( self::action_url( 'resend', $row->id ) ) . '">' . esc_html_x( 'Resend', 'action: send the email again', 'lean-mail' ) . '</a></div>';
 		}
 		echo '<div class="clear"></div></div>';
 		echo '</div>';

@@ -2,7 +2,7 @@
     "name": "erikkubica/lean-mail",
     "description": "Sends all WordPress email through SMTP or an email API (Resend, Postmark, SendGrid, Mailgun, Brevo, Amazon SES, Mailjet, SparkPost), with an optional fallback provider and a lean email log.",
     "type": "wordpress-plugin",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "license": "GPL-2.0-or-later",
     "authors": [
         {

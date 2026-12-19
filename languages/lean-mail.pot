@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-19T18:12:45+01:00\n"
+"POT-Creation-Date: 2026-12-19T18:28:46+01:00\n"
 "Project-Id-Version: Lean Mail 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/erikkubica/lean-mail/issues\n"
 "X-Domain: lean-mail\n"
@@ -21,7 +21,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: lean-mail.php:4
-msgid "https://wordpress.org/plugins/lean-mail/"
+msgid "https://github.com/erikkubica/lean-mail"
 msgstr ""
 
 #. Description of the plugin
@@ -40,7 +40,7 @@ msgid "https://erik-kubica.dev"
 msgstr ""
 
 #: includes/class-admin.php:45
-#: includes/class-admin.php:451
+#: includes/class-admin.php:454
 msgid "Mail"
 msgstr ""
 
@@ -125,214 +125,214 @@ msgid "Needed to view and resend emails. Attachments are never stored."
 msgstr ""
 
 #. translators: %s: constant name.
-#: includes/class-admin.php:238
+#: includes/class-admin.php:241
 #, php-format
 msgid "Set in wp-config.php (%s)."
 msgstr ""
 
-#: includes/class-admin.php:266
+#: includes/class-admin.php:269
 msgid "••••• saved"
 msgstr ""
 
-#: includes/class-admin.php:269
+#: includes/class-admin.php:272
 msgid "Remove"
 msgstr ""
 
-#: includes/class-admin.php:270
+#: includes/class-admin.php:273
 msgid "Stored encrypted. Leave blank to keep it."
 msgstr ""
 
 #. translators: %s: constant name.
-#: includes/class-admin.php:287
+#: includes/class-admin.php:290
 #, php-format
 msgid "Defined by %s in wp-config.php."
 msgstr ""
 
-#: includes/class-admin.php:438
+#: includes/class-admin.php:441
 msgid "Sender"
 msgstr ""
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:442
 msgid "Delivery"
 msgstr ""
 
-#: includes/class-admin.php:440
+#: includes/class-admin.php:443
 msgid "Fallback"
 msgstr ""
 
-#: includes/class-admin.php:441
+#: includes/class-admin.php:444
 msgid "Test"
 msgstr ""
 
-#: includes/class-admin.php:442
+#: includes/class-admin.php:445
 msgid "Log"
 msgstr ""
 
-#: includes/class-admin.php:453
-#: includes/class-admin.php:573
+#: includes/class-admin.php:456
+#: includes/class-admin.php:576
 msgid "Back to the email log"
 msgstr ""
 
-#: includes/class-admin.php:495
+#: includes/class-admin.php:498
 msgid "Some saved credentials can no longer be decrypted (the WordPress salts changed). Enter them again below."
 msgstr ""
 
-#: includes/class-admin.php:498
+#: includes/class-admin.php:501
 msgid "OpenSSL is not available, so saved credentials are only obfuscated, not encrypted. Prefer defining them as constants in wp-config.php."
 msgstr ""
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:507
 msgid "Delivery is disabled by LEAN_MAIL_DISABLE_DELIVERY: email is logged but not sent."
 msgstr ""
 
-#: includes/class-admin.php:509
+#: includes/class-admin.php:512
 msgid "Email is sent with PHP mail(), which often ends up in spam or is not delivered at all. Choose an SMTP server or an email API on the Delivery tab."
 msgstr ""
 
 #. translators: %s: provider name.
-#: includes/class-admin.php:512
+#: includes/class-admin.php:515
 #, php-format
 msgid "%s is missing required settings; email will not be sent through it."
 msgstr ""
 
-#: includes/class-admin.php:537
+#: includes/class-admin.php:540
 msgid "Send to"
 msgstr ""
 
-#: includes/class-admin.php:539
+#: includes/class-admin.php:542
 msgid "Sends a short email with the saved settings."
 msgstr ""
 
-#: includes/class-admin.php:540
+#: includes/class-admin.php:543
 msgid "Send test email"
 msgstr ""
 
-#: includes/class-admin.php:556
+#: includes/class-admin.php:559
 msgid "Search emails"
 msgstr ""
 
-#: includes/class-admin.php:560
+#: includes/class-admin.php:563
 msgid "Log settings"
 msgstr ""
 
-#: includes/class-admin.php:573
+#: includes/class-admin.php:576
 msgid "This email no longer exists."
 msgstr ""
 
-#: includes/class-admin.php:583
+#: includes/class-admin.php:586
 #: includes/class-log-table.php:160
 msgid "(no subject)"
 msgstr ""
 
-#: includes/class-admin.php:588
+#: includes/class-admin.php:591
 msgid "The message body was not stored."
 msgstr ""
 
-#: includes/class-admin.php:591
+#: includes/class-admin.php:594
 msgid "Message"
 msgstr ""
 
-#: includes/class-admin.php:595
+#: includes/class-admin.php:598
 msgid "Headers"
 msgstr ""
 
-#: includes/class-admin.php:600
-#: includes/class-admin.php:614
+#: includes/class-admin.php:603
+#: includes/class-admin.php:617
 #: includes/class-log-table.php:45
 #: includes/class-log.php:265
 msgid "Status"
 msgstr ""
 
-#: includes/class-admin.php:601
+#: includes/class-admin.php:604
 #: includes/class-log.php:125
 msgid "Sent"
 msgstr ""
 
-#: includes/class-admin.php:602
+#: includes/class-admin.php:605
 #: includes/class-log-table.php:44
 msgid "Provider"
 msgstr ""
 
-#: includes/class-admin.php:603
+#: includes/class-admin.php:606
 #: includes/class-log-table.php:43
 #: includes/class-log.php:261
 msgid "To"
 msgstr ""
 
-#: includes/class-admin.php:606
+#: includes/class-admin.php:609
 msgid "Attachments"
 msgstr ""
 
-#: includes/class-admin.php:608
+#: includes/class-admin.php:611
 msgid "Email"
 msgstr ""
 
-#: includes/class-admin.php:619
+#: includes/class-admin.php:622
 #: includes/class-log-table.php:99
 #: includes/class-log-table.php:158
 msgid "Delete"
 msgstr ""
 
-#: includes/class-admin.php:621
+#: includes/class-admin.php:624
 #: includes/class-log-table.php:156
-#: includes/providers/class-resend.php:36
+msgctxt "action: send the email again"
 msgid "Resend"
 msgstr ""
 
-#: includes/class-admin.php:626
+#: includes/class-admin.php:629
 msgid "Resending does not include attachments."
 msgstr ""
 
-#: includes/class-admin.php:651
+#: includes/class-admin.php:654
 msgid "Enter a valid email address."
 msgstr ""
 
 #. translators: %s: site name.
-#: includes/class-admin.php:655
+#: includes/class-admin.php:658
 #, php-format
 msgid "Test email from %s"
 msgstr ""
 
-#: includes/class-admin.php:656
+#: includes/class-admin.php:659
 msgid "This is a test email sent by Lean Mail. If you can read it, email delivery works."
 msgstr ""
 
 #. translators: %s: recipient.
-#: includes/class-admin.php:672
+#: includes/class-admin.php:675
 #, php-format
 msgid "Email to %s was logged but not sent: delivery is disabled."
 msgstr ""
 
 #. translators: 1: recipient, 2: provider name.
-#: includes/class-admin.php:677
+#: includes/class-admin.php:680
 #, php-format
 msgid "Email sent to %1$s via %2$s."
 msgstr ""
 
 #. translators: %s: error message.
-#: includes/class-admin.php:680
+#: includes/class-admin.php:683
 #, php-format
 msgid "Sending failed: %s"
 msgstr ""
 
-#: includes/class-admin.php:680
+#: includes/class-admin.php:683
 #: includes/class-result.php:59
 msgid "Unknown error."
 msgstr ""
 
-#: includes/class-admin.php:691
+#: includes/class-admin.php:694
 msgid "This email cannot be resent: its body was not stored."
 msgstr ""
 
 #. translators: %d: number of emails.
-#: includes/class-admin.php:714
+#: includes/class-admin.php:717
 #, php-format
 msgid "%d email deleted."
 msgid_plural "%d emails deleted."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-admin.php:724
+#: includes/class-admin.php:727
 msgid "Sorry, you are not allowed to do that."
 msgstr ""
 
@@ -482,6 +482,10 @@ msgstr ""
 
 #: includes/providers/class-postmark.php:65
 msgid "Optional. Defaults to \"outbound\" (transactional)."
+msgstr ""
+
+#: includes/providers/class-resend.php:36
+msgid "Resend"
 msgstr ""
 
 #: includes/providers/class-sendgrid.php:36

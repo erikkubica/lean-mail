@@ -153,7 +153,7 @@ class Log_Table extends \WP_List_Table {
 		);
 		$actions = array( 'view' => '<a href="' . esc_url( $view ) . '">' . esc_html__( 'View', 'lean-mail' ) . '</a>' );
 		if ( $item->has_body ) {
-			$actions['resend'] = '<a href="' . esc_url( Admin::action_url( 'resend', $item->id ) ) . '">' . esc_html__( 'Resend', 'lean-mail' ) . '</a>';
+			$actions['resend'] = '<a href="' . esc_url( Admin::action_url( 'resend', $item->id ) ) . '">' . esc_html_x( 'Resend', 'action: send the email again', 'lean-mail' ) . '</a>';
 		}
 		$actions['delete'] = '<a class="submitdelete" href="' . esc_url( Admin::action_url( 'delete', $item->id ) ) . '">' . esc_html__( 'Delete', 'lean-mail' ) . '</a>';
 

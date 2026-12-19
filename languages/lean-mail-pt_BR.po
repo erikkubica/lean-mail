@@ -1,0 +1,608 @@
+# Copyright (C) 2026 Erik Kubica NetLime
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Lean Mail 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/erikkubica/lean-mail/issues\n"
+"POT-Creation-Date: 2026-12-19T18:28:46+01:00\n"
+"PO-Revision-Date: 2026-12-19 12:00+0100\n"
+"Last-Translator: Erik Kubica NetLime\n"
+"Language-Team: Portuguese (Brazil)\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: lean-mail\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: lean-mail.php:3
+msgid "Lean Mail"
+msgstr "Lean Mail"
+
+#. Plugin URI of the plugin
+#: lean-mail.php:4
+msgid "https://github.com/erikkubica/lean-mail"
+msgstr "https://github.com/erikkubica/lean-mail"
+
+#. Description of the plugin
+#: lean-mail.php:5
+msgid ""
+"Sends all WordPress email through SMTP or an email API (Resend, Postmark, "
+"SendGrid, Mailgun, Brevo, Amazon SES, Mailjet, SparkPost), with an optional "
+"fallback provider and a lean email log."
+msgstr ""
+"Envia todos os e-mails do WordPress por SMTP ou por uma API de e-mail "
+"(Resend, Postmark, SendGrid, Mailgun, Brevo, Amazon SES, Mailjet, "
+"SparkPost), com um provedor alternativo opcional e um registro de e-mails "
+"enxuto."
+
+#. Author of the plugin
+#: lean-mail.php:9
+msgid "Erik Kubica NetLime"
+msgstr "Erik Kubica NetLime"
+
+#. Author URI of the plugin
+#: lean-mail.php:10
+msgid "https://erik-kubica.dev"
+msgstr "https://erik-kubica.dev"
+
+#: includes/class-admin.php:45 includes/class-admin.php:454
+msgid "Mail"
+msgstr "E-mail"
+
+#: includes/class-admin.php:56
+msgid "Settings"
+msgstr "Configurações"
+
+#: includes/class-admin.php:85
+msgid "From email"
+msgstr "E-mail do remetente"
+
+#: includes/class-admin.php:85
+msgid ""
+"Replaces the WordPress default (wordpress@…). Plugins that set their own "
+"sender keep it unless forced."
+msgstr ""
+"Substitui o endereço padrão do WordPress (wordpress@…). Plugins que definem "
+"o próprio remetente o mantêm, a menos que seja forçado."
+
+#: includes/class-admin.php:86
+msgid "Force from email"
+msgstr "Forçar e-mail do remetente"
+
+#: includes/class-admin.php:86
+msgid ""
+"Always use this address, even when a plugin such as WooCommerce sets its own."
+msgstr ""
+"Sempre usar este endereço, mesmo quando um plugin como o WooCommerce define "
+"o seu."
+
+#: includes/class-admin.php:87
+msgid "From name"
+msgstr "Nome do remetente"
+
+#: includes/class-admin.php:88
+msgid "Force from name"
+msgstr "Forçar nome do remetente"
+
+#: includes/class-admin.php:88
+msgid "Always use this name."
+msgstr "Sempre usar este nome."
+
+#: includes/class-admin.php:89
+msgid "Return path"
+msgstr "Return-Path"
+
+#: includes/class-admin.php:89
+msgid "Send bounces to the From address (SMTP)."
+msgstr "Enviar as devoluções (bounces) para o endereço do remetente (SMTP)."
+
+#: includes/class-admin.php:94
+msgid "Send with"
+msgstr "Enviar com"
+
+#: includes/class-admin.php:98
+msgid "Fallback provider"
+msgstr "Provedor alternativo"
+
+#: includes/class-admin.php:98
+msgid "— None —"
+msgstr "— Nenhum —"
+
+#: includes/class-admin.php:98
+msgid "Used only when the main provider fails to send an email."
+msgstr ""
+"Usado somente quando o provedor principal não consegue enviar um e-mail."
+
+#: includes/class-admin.php:103
+msgid "Log email"
+msgstr "Registrar e-mails"
+
+#: includes/class-admin.php:103
+msgid "Keep a log of every email sent."
+msgstr "Manter um registro de cada e-mail enviado."
+
+#: includes/class-admin.php:104
+msgid "Keep log for"
+msgstr "Manter o registro por"
+
+#: includes/class-admin.php:104
+msgid "Days. 0 keeps the log forever."
+msgstr "Dias. Com 0, o registro é mantido para sempre."
+
+#: includes/class-admin.php:105
+msgid "Store message bodies"
+msgstr "Armazenar o conteúdo das mensagens"
+
+#: includes/class-admin.php:105
+msgid "Needed to view and resend emails. Attachments are never stored."
+msgstr ""
+"Necessário para visualizar e reenviar e-mails. Anexos nunca são armazenados."
+
+#. translators: %s: constant name.
+#: includes/class-admin.php:241
+#, php-format
+msgid "Set in wp-config.php (%s)."
+msgstr "Definido no wp-config.php (%s)."
+
+#: includes/class-admin.php:269
+msgid "••••• saved"
+msgstr "••••• salvo"
+
+#: includes/class-admin.php:272
+msgid "Remove"
+msgstr "Remover"
+
+#: includes/class-admin.php:273
+msgid "Stored encrypted. Leave blank to keep it."
+msgstr "Armazenado com criptografia. Deixe em branco para manter."
+
+#. translators: %s: constant name.
+#: includes/class-admin.php:290
+#, php-format
+msgid "Defined by %s in wp-config.php."
+msgstr "Definido por %s no wp-config.php."
+
+#: includes/class-admin.php:441
+msgid "Sender"
+msgstr "Remetente"
+
+#: includes/class-admin.php:442
+msgid "Delivery"
+msgstr "Entrega"
+
+#: includes/class-admin.php:443
+msgid "Fallback"
+msgstr "Alternativo"
+
+#: includes/class-admin.php:444
+msgid "Test"
+msgstr "Teste"
+
+#: includes/class-admin.php:445
+msgid "Log"
+msgstr "Registro"
+
+#: includes/class-admin.php:456 includes/class-admin.php:576
+msgid "Back to the email log"
+msgstr "Voltar ao registro de e-mails"
+
+#: includes/class-admin.php:498
+msgid ""
+"Some saved credentials can no longer be decrypted (the WordPress salts "
+"changed). Enter them again below."
+msgstr ""
+"Algumas credenciais salvas não podem mais ser descriptografadas (os salts do "
+"WordPress foram alterados). Digite-as novamente abaixo."
+
+#: includes/class-admin.php:501
+msgid ""
+"OpenSSL is not available, so saved credentials are only obfuscated, not "
+"encrypted. Prefer defining them as constants in wp-config.php."
+msgstr ""
+"O OpenSSL não está disponível, então as credenciais salvas são apenas "
+"ofuscadas, não criptografadas. Prefira defini-las como constantes no wp-"
+"config.php."
+
+#: includes/class-admin.php:507
+msgid ""
+"Delivery is disabled by LEAN_MAIL_DISABLE_DELIVERY: email is logged but not "
+"sent."
+msgstr ""
+"A entrega está desativada por LEAN_MAIL_DISABLE_DELIVERY: os e-mails são "
+"registrados, mas não enviados."
+
+#: includes/class-admin.php:512
+msgid ""
+"Email is sent with PHP mail(), which often ends up in spam or is not "
+"delivered at all. Choose an SMTP server or an email API on the Delivery tab."
+msgstr ""
+"Os e-mails são enviados com PHP mail(), que muitas vezes vão parar no spam "
+"ou nem são entregues. Escolha um servidor SMTP ou uma API de e-mail na aba "
+"Entrega."
+
+#. translators: %s: provider name.
+#: includes/class-admin.php:515
+#, php-format
+msgid "%s is missing required settings; email will not be sent through it."
+msgstr ""
+"Faltam configurações obrigatórias em %s; nenhum e-mail será enviado por ele."
+
+#: includes/class-admin.php:540
+msgid "Send to"
+msgstr "Enviar para"
+
+#: includes/class-admin.php:542
+msgid "Sends a short email with the saved settings."
+msgstr "Envia um e-mail curto com as configurações salvas."
+
+#: includes/class-admin.php:543
+msgid "Send test email"
+msgstr "Enviar e-mail de teste"
+
+#: includes/class-admin.php:559
+msgid "Search emails"
+msgstr "Pesquisar e-mails"
+
+#: includes/class-admin.php:563
+msgid "Log settings"
+msgstr "Configurações do registro"
+
+#: includes/class-admin.php:576
+msgid "This email no longer exists."
+msgstr "Este e-mail não existe mais."
+
+#: includes/class-admin.php:586 includes/class-log-table.php:160
+msgid "(no subject)"
+msgstr "(sem assunto)"
+
+#: includes/class-admin.php:591
+msgid "The message body was not stored."
+msgstr "O conteúdo da mensagem não foi armazenado."
+
+#: includes/class-admin.php:594
+msgid "Message"
+msgstr "Mensagem"
+
+#: includes/class-admin.php:598
+msgid "Headers"
+msgstr "Cabeçalhos"
+
+#: includes/class-admin.php:603 includes/class-admin.php:617
+#: includes/class-log-table.php:45 includes/class-log.php:265
+msgid "Status"
+msgstr "Status"
+
+#: includes/class-admin.php:604 includes/class-log.php:125
+msgid "Sent"
+msgstr "Enviado"
+
+#: includes/class-admin.php:605 includes/class-log-table.php:44
+msgid "Provider"
+msgstr "Provedor"
+
+#: includes/class-admin.php:606 includes/class-log-table.php:43
+#: includes/class-log.php:261
+msgid "To"
+msgstr "Para"
+
+#: includes/class-admin.php:609
+msgid "Attachments"
+msgstr "Anexos"
+
+#: includes/class-admin.php:611
+msgid "Email"
+msgstr "E-mail"
+
+#: includes/class-admin.php:622 includes/class-log-table.php:99
+#: includes/class-log-table.php:158
+msgid "Delete"
+msgstr "Excluir"
+
+#: includes/class-admin.php:624 includes/class-log-table.php:156
+msgctxt "action: send the email again"
+msgid "Resend"
+msgstr "Reenviar"
+
+#: includes/class-admin.php:629
+msgid "Resending does not include attachments."
+msgstr "O reenvio não inclui os anexos."
+
+#: includes/class-admin.php:654
+msgid "Enter a valid email address."
+msgstr "Digite um endereço de e-mail válido."
+
+#. translators: %s: site name.
+#: includes/class-admin.php:658
+#, php-format
+msgid "Test email from %s"
+msgstr "E-mail de teste de %s"
+
+#: includes/class-admin.php:659
+msgid ""
+"This is a test email sent by Lean Mail. If you can read it, email delivery "
+"works."
+msgstr ""
+"Este é um e-mail de teste enviado pelo Lean Mail. Se você consegue lê-lo, o "
+"envio de e-mails está funcionando."
+
+#. translators: %s: recipient.
+#: includes/class-admin.php:675
+#, php-format
+msgid "Email to %s was logged but not sent: delivery is disabled."
+msgstr ""
+"O e-mail para %s foi registrado, mas não enviado: a entrega está desativada."
+
+#. translators: 1: recipient, 2: provider name.
+#: includes/class-admin.php:680
+#, php-format
+msgid "Email sent to %1$s via %2$s."
+msgstr "E-mail enviado para %1$s via %2$s."
+
+#. translators: %s: error message.
+#: includes/class-admin.php:683
+#, php-format
+msgid "Sending failed: %s"
+msgstr "Falha no envio: %s"
+
+#: includes/class-admin.php:683 includes/class-result.php:59
+msgid "Unknown error."
+msgstr "Erro desconhecido."
+
+#: includes/class-admin.php:694
+msgid "This email cannot be resent: its body was not stored."
+msgstr "Este e-mail não pode ser reenviado: o conteúdo não foi armazenado."
+
+#. translators: %d: number of emails.
+#: includes/class-admin.php:717
+#, php-format
+msgid "%d email deleted."
+msgid_plural "%d emails deleted."
+msgstr[0] "%d e-mail excluído."
+msgstr[1] "%d e-mails excluídos."
+
+#: includes/class-admin.php:727
+msgid "Sorry, you are not allowed to do that."
+msgstr "Você não tem permissão para fazer isso."
+
+#: includes/class-log-table.php:42 includes/class-log.php:257
+msgid "Subject"
+msgstr "Assunto"
+
+#: includes/class-log-table.php:46 includes/class-log.php:253
+msgid "Date"
+msgstr "Data"
+
+#: includes/class-log-table.php:59
+msgid "All"
+msgstr "Todos"
+
+#: includes/class-log-table.php:128
+msgid "No emails logged yet."
+msgstr "Nenhum e-mail registrado ainda."
+
+#: includes/class-log-table.php:154
+msgid "View"
+msgstr "Ver"
+
+#: includes/class-log.php:126
+msgid "Failed"
+msgstr "Falhou"
+
+#: includes/class-log.php:127
+msgid "Not sent (delivery disabled)"
+msgstr "Não enviado (entrega desativada)"
+
+#: includes/class-log.php:249 includes/class-plugin.php:324
+#: includes/class-plugin.php:338
+msgid "Email log"
+msgstr "Registro de e-mails"
+
+#. translators: %s: provider name.
+#: includes/class-plugin.php:150
+#, php-format
+msgid "%s (fallback)"
+msgstr "%s (alternativo)"
+
+#: includes/class-plugin.php:190
+msgid "Delivery is disabled (LEAN_MAIL_DISABLE_DELIVERY)."
+msgstr "A entrega está desativada (LEAN_MAIL_DISABLE_DELIVERY)."
+
+#. translators: %s: provider ID.
+#: includes/class-plugin.php:208
+#, php-format
+msgid "Unknown provider \"%s\"."
+msgstr "Provedor desconhecido \"%s\"."
+
+#: includes/class-plugin.php:212
+msgid "not configured."
+msgstr "não configurado."
+
+#. translators: 1: HTTP status code, 2: error message from the API.
+#: includes/class-provider.php:165
+#, php-format
+msgid "HTTP %1$d: %2$s"
+msgstr "HTTP %1$d: %2$s"
+
+#: includes/providers/class-brevo.php:36
+msgid "Brevo"
+msgstr "Brevo"
+
+#. translators: %s: link to the provider's dashboard.
+#: includes/providers/class-brevo.php:46
+#: includes/providers/class-mailgun.php:47
+#: includes/providers/class-postmark.php:46
+#: includes/providers/class-resend.php:46
+#: includes/providers/class-sendgrid.php:46
+#, php-format
+msgid "Create an API key at %s."
+msgstr "Crie uma chave de API em %s."
+
+#: includes/providers/class-brevo.php:57
+#: includes/providers/class-mailgun.php:58
+#: includes/providers/class-mailjet.php:57
+#: includes/providers/class-resend.php:57
+#: includes/providers/class-sendgrid.php:57
+#: includes/providers/class-sparkpost.php:56
+msgid "API key"
+msgstr "Chave de API"
+
+#: includes/providers/class-mail.php:37
+msgid "PHP mail() (WordPress default)"
+msgstr "PHP mail() (padrão do WordPress)"
+
+#: includes/providers/class-mailgun.php:37
+msgid "Mailgun"
+msgstr "Mailgun"
+
+#: includes/providers/class-mailgun.php:65
+msgid "Sending domain"
+msgstr "Domínio de envio"
+
+#: includes/providers/class-mailgun.php:68
+msgid "For example mg.example.com."
+msgstr "Por exemplo, mg.example.com."
+
+#: includes/providers/class-mailgun.php:71
+#: includes/providers/class-sendgrid.php:64 includes/providers/class-ses.php:66
+#: includes/providers/class-sparkpost.php:63
+msgid "Region"
+msgstr "Região"
+
+#: includes/providers/class-mailgun.php:76
+#: includes/providers/class-sparkpost.php:68
+msgid "US"
+msgstr "EUA"
+
+#: includes/providers/class-mailgun.php:77
+#: includes/providers/class-sparkpost.php:69
+msgid "EU"
+msgstr "UE"
+
+#: includes/providers/class-mailjet.php:36
+msgid "Mailjet"
+msgstr "Mailjet"
+
+#. translators: %s: link to the provider's dashboard.
+#: includes/providers/class-mailjet.php:46
+#, php-format
+msgid "Find your API key and secret key at %s."
+msgstr "Encontre sua chave de API e sua chave secreta em %s."
+
+#: includes/providers/class-mailjet.php:62
+msgid "Secret key"
+msgstr "Chave secreta"
+
+#: includes/providers/class-postmark.php:36
+msgid "Postmark"
+msgstr "Postmark"
+
+#: includes/providers/class-postmark.php:57
+msgid "Server API token"
+msgstr "Token de API do servidor"
+
+#: includes/providers/class-postmark.php:64
+msgid "Message stream"
+msgstr "Message stream"
+
+#: includes/providers/class-postmark.php:65
+msgid "Optional. Defaults to \"outbound\" (transactional)."
+msgstr "Opcional. O padrão é \"outbound\" (transacional)."
+
+#: includes/providers/class-resend.php:36
+msgid "Resend"
+msgstr "Resend"
+
+#: includes/providers/class-sendgrid.php:36
+msgid "SendGrid"
+msgstr "SendGrid"
+
+#: includes/providers/class-sendgrid.php:69
+msgid "Global"
+msgstr "Global"
+
+#: includes/providers/class-sendgrid.php:70
+msgid "EU (regional subuser)"
+msgstr "UE (subusuário regional)"
+
+#: includes/providers/class-ses.php:36
+msgid "Amazon SES"
+msgstr "Amazon SES"
+
+#: includes/providers/class-ses.php:45
+msgid ""
+"Use an IAM access key allowed to call ses:SendEmail (and ses:SendRawEmail)."
+msgstr ""
+"Use uma chave de acesso do IAM com permissão para chamar ses:SendEmail (e "
+"ses:SendRawEmail)."
+
+#: includes/providers/class-ses.php:56
+msgid "Access key ID"
+msgstr "ID da chave de acesso"
+
+#: includes/providers/class-ses.php:60
+msgid "Secret access key"
+msgstr "Chave de acesso secreta"
+
+#: includes/providers/class-ses.php:70
+msgid "For example eu-central-1."
+msgstr "Por exemplo, eu-central-1."
+
+#: includes/providers/class-smtp.php:38
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/providers/class-smtp.php:49
+msgid "Host"
+msgstr "Host"
+
+#: includes/providers/class-smtp.php:53
+msgid "Port"
+msgstr "Porta"
+
+#: includes/providers/class-smtp.php:58
+msgid "Encryption"
+msgstr "Criptografia"
+
+#: includes/providers/class-smtp.php:62
+msgid "None"
+msgstr "Nenhuma"
+
+#: includes/providers/class-smtp.php:63
+msgid "SSL (usually port 465)"
+msgstr "SSL (geralmente porta 465)"
+
+#: includes/providers/class-smtp.php:64
+msgid "STARTTLS (usually port 587)"
+msgstr "STARTTLS (geralmente porta 587)"
+
+#: includes/providers/class-smtp.php:68
+msgid "Auto TLS"
+msgstr "TLS automático"
+
+#: includes/providers/class-smtp.php:71
+msgid "With encryption \"None\", upgrade to TLS when the server offers it."
+msgstr ""
+"Com a criptografia \"Nenhuma\", mudar para TLS quando o servidor oferecer."
+
+#: includes/providers/class-smtp.php:74
+msgid "Authentication"
+msgstr "Autenticação"
+
+#: includes/providers/class-smtp.php:78
+msgid "Username"
+msgstr "Nome de usuário"
+
+#: includes/providers/class-smtp.php:80
+msgid "Password"
+msgstr "Senha"
+
+#: includes/providers/class-sparkpost.php:36
+msgid "SparkPost"
+msgstr "SparkPost"
+
+#: includes/providers/class-sparkpost.php:45
+msgid "Use an API key with the \"Transmissions: Read/Write\" permission."
+msgstr "Use uma chave de API com a permissão \"Transmissions: Read/Write\"."

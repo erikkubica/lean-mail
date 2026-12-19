@@ -1,0 +1,610 @@
+# Copyright (C) 2026 Erik Kubica NetLime
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Lean Mail 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/erikkubica/lean-mail/issues\n"
+"POT-Creation-Date: 2026-12-19T18:28:46+01:00\n"
+"PO-Revision-Date: 2026-12-19 12:00+0100\n"
+"Last-Translator: Erik Kubica NetLime\n"
+"Language-Team: Dutch\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: lean-mail\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: lean-mail.php:3
+msgid "Lean Mail"
+msgstr "Lean Mail"
+
+#. Plugin URI of the plugin
+#: lean-mail.php:4
+msgid "https://github.com/erikkubica/lean-mail"
+msgstr "https://github.com/erikkubica/lean-mail"
+
+#. Description of the plugin
+#: lean-mail.php:5
+msgid ""
+"Sends all WordPress email through SMTP or an email API (Resend, Postmark, "
+"SendGrid, Mailgun, Brevo, Amazon SES, Mailjet, SparkPost), with an optional "
+"fallback provider and a lean email log."
+msgstr ""
+"Verstuurt alle WordPress-e-mail via SMTP of een e-mail-API (Resend, "
+"Postmark, SendGrid, Mailgun, Brevo, Amazon SES, Mailjet, SparkPost), met een "
+"optionele reserveprovider en een compact e-maillogboek."
+
+#. Author of the plugin
+#: lean-mail.php:9
+msgid "Erik Kubica NetLime"
+msgstr "Erik Kubica NetLime"
+
+#. Author URI of the plugin
+#: lean-mail.php:10
+msgid "https://erik-kubica.dev"
+msgstr "https://erik-kubica.dev"
+
+#: includes/class-admin.php:45 includes/class-admin.php:454
+msgid "Mail"
+msgstr "E-mail"
+
+#: includes/class-admin.php:56
+msgid "Settings"
+msgstr "Instellingen"
+
+#: includes/class-admin.php:85
+msgid "From email"
+msgstr "Afzender-e-mail"
+
+#: includes/class-admin.php:85
+msgid ""
+"Replaces the WordPress default (wordpress@…). Plugins that set their own "
+"sender keep it unless forced."
+msgstr ""
+"Vervangt het standaardadres van WordPress (wordpress@…). Plugins die een "
+"eigen afzender instellen, behouden die, tenzij deze wordt afgedwongen."
+
+#: includes/class-admin.php:86
+msgid "Force from email"
+msgstr "Afzender-e-mail afdwingen"
+
+#: includes/class-admin.php:86
+msgid ""
+"Always use this address, even when a plugin such as WooCommerce sets its own."
+msgstr ""
+"Altijd dit adres gebruiken, ook als een plugin zoals WooCommerce een eigen "
+"adres instelt."
+
+#: includes/class-admin.php:87
+msgid "From name"
+msgstr "Afzendernaam"
+
+#: includes/class-admin.php:88
+msgid "Force from name"
+msgstr "Afzendernaam afdwingen"
+
+#: includes/class-admin.php:88
+msgid "Always use this name."
+msgstr "Altijd deze naam gebruiken."
+
+#: includes/class-admin.php:89
+msgid "Return path"
+msgstr "Return-Path"
+
+#: includes/class-admin.php:89
+msgid "Send bounces to the From address (SMTP)."
+msgstr "Bounces naar het afzenderadres sturen (SMTP)."
+
+#: includes/class-admin.php:94
+msgid "Send with"
+msgstr "Versturen met"
+
+#: includes/class-admin.php:98
+msgid "Fallback provider"
+msgstr "Reserveprovider"
+
+#: includes/class-admin.php:98
+msgid "— None —"
+msgstr "— Geen —"
+
+#: includes/class-admin.php:98
+msgid "Used only when the main provider fails to send an email."
+msgstr ""
+"Wordt alleen gebruikt als de hoofdprovider een e-mail niet kan versturen."
+
+#: includes/class-admin.php:103
+msgid "Log email"
+msgstr "E-mail loggen"
+
+#: includes/class-admin.php:103
+msgid "Keep a log of every email sent."
+msgstr "Een logboek bijhouden van elke verstuurde e-mail."
+
+#: includes/class-admin.php:104
+msgid "Keep log for"
+msgstr "Logboek bewaren gedurende"
+
+#: includes/class-admin.php:104
+msgid "Days. 0 keeps the log forever."
+msgstr "Dagen. Met 0 wordt het logboek altijd bewaard."
+
+#: includes/class-admin.php:105
+msgid "Store message bodies"
+msgstr "Berichtinhoud opslaan"
+
+#: includes/class-admin.php:105
+msgid "Needed to view and resend emails. Attachments are never stored."
+msgstr ""
+"Nodig om e-mails te bekijken en opnieuw te versturen. Bijlagen worden nooit "
+"opgeslagen."
+
+#. translators: %s: constant name.
+#: includes/class-admin.php:241
+#, php-format
+msgid "Set in wp-config.php (%s)."
+msgstr "Ingesteld in wp-config.php (%s)."
+
+#: includes/class-admin.php:269
+msgid "••••• saved"
+msgstr "••••• opgeslagen"
+
+#: includes/class-admin.php:272
+msgid "Remove"
+msgstr "Verwijderen"
+
+#: includes/class-admin.php:273
+msgid "Stored encrypted. Leave blank to keep it."
+msgstr "Versleuteld opgeslagen. Laat leeg om de huidige waarde te behouden."
+
+#. translators: %s: constant name.
+#: includes/class-admin.php:290
+#, php-format
+msgid "Defined by %s in wp-config.php."
+msgstr "Gedefinieerd door %s in wp-config.php."
+
+#: includes/class-admin.php:441
+msgid "Sender"
+msgstr "Afzender"
+
+#: includes/class-admin.php:442
+msgid "Delivery"
+msgstr "Bezorging"
+
+#: includes/class-admin.php:443
+msgid "Fallback"
+msgstr "Reserve"
+
+#: includes/class-admin.php:444
+msgid "Test"
+msgstr "Test"
+
+#: includes/class-admin.php:445
+msgid "Log"
+msgstr "Logboek"
+
+#: includes/class-admin.php:456 includes/class-admin.php:576
+msgid "Back to the email log"
+msgstr "Terug naar het e-maillogboek"
+
+#: includes/class-admin.php:498
+msgid ""
+"Some saved credentials can no longer be decrypted (the WordPress salts "
+"changed). Enter them again below."
+msgstr ""
+"Sommige opgeslagen inloggegevens kunnen niet meer worden ontsleuteld (de "
+"WordPress-salts zijn gewijzigd). Voer ze hieronder opnieuw in."
+
+#: includes/class-admin.php:501
+msgid ""
+"OpenSSL is not available, so saved credentials are only obfuscated, not "
+"encrypted. Prefer defining them as constants in wp-config.php."
+msgstr ""
+"OpenSSL is niet beschikbaar, dus opgeslagen inloggegevens worden alleen "
+"versluierd, niet versleuteld. Definieer ze bij voorkeur als constanten in wp-"
+"config.php."
+
+#: includes/class-admin.php:507
+msgid ""
+"Delivery is disabled by LEAN_MAIL_DISABLE_DELIVERY: email is logged but not "
+"sent."
+msgstr ""
+"Bezorging is uitgeschakeld door LEAN_MAIL_DISABLE_DELIVERY: e-mail wordt "
+"gelogd maar niet verstuurd."
+
+#: includes/class-admin.php:512
+msgid ""
+"Email is sent with PHP mail(), which often ends up in spam or is not "
+"delivered at all. Choose an SMTP server or an email API on the Delivery tab."
+msgstr ""
+"E-mail wordt verstuurd met PHP mail(), waardoor deze vaak in de spam belandt "
+"of helemaal niet aankomt. Kies een SMTP-server of een e-mail-API op het "
+"tabblad Bezorging."
+
+#. translators: %s: provider name.
+#: includes/class-admin.php:515
+#, php-format
+msgid "%s is missing required settings; email will not be sent through it."
+msgstr ""
+"Bij %s ontbreken vereiste instellingen; er wordt geen e-mail via deze "
+"provider verstuurd."
+
+#: includes/class-admin.php:540
+msgid "Send to"
+msgstr "Versturen naar"
+
+#: includes/class-admin.php:542
+msgid "Sends a short email with the saved settings."
+msgstr "Verstuurt een korte e-mail met de opgeslagen instellingen."
+
+#: includes/class-admin.php:543
+msgid "Send test email"
+msgstr "Test-e-mail versturen"
+
+#: includes/class-admin.php:559
+msgid "Search emails"
+msgstr "E-mails zoeken"
+
+#: includes/class-admin.php:563
+msgid "Log settings"
+msgstr "Logboekinstellingen"
+
+#: includes/class-admin.php:576
+msgid "This email no longer exists."
+msgstr "Deze e-mail bestaat niet meer."
+
+#: includes/class-admin.php:586 includes/class-log-table.php:160
+msgid "(no subject)"
+msgstr "(geen onderwerp)"
+
+#: includes/class-admin.php:591
+msgid "The message body was not stored."
+msgstr "De berichtinhoud is niet opgeslagen."
+
+#: includes/class-admin.php:594
+msgid "Message"
+msgstr "Bericht"
+
+#: includes/class-admin.php:598
+msgid "Headers"
+msgstr "Headers"
+
+#: includes/class-admin.php:603 includes/class-admin.php:617
+#: includes/class-log-table.php:45 includes/class-log.php:265
+msgid "Status"
+msgstr "Status"
+
+#: includes/class-admin.php:604 includes/class-log.php:125
+msgid "Sent"
+msgstr "Verstuurd"
+
+#: includes/class-admin.php:605 includes/class-log-table.php:44
+msgid "Provider"
+msgstr "Provider"
+
+#: includes/class-admin.php:606 includes/class-log-table.php:43
+#: includes/class-log.php:261
+msgid "To"
+msgstr "Aan"
+
+#: includes/class-admin.php:609
+msgid "Attachments"
+msgstr "Bijlagen"
+
+#: includes/class-admin.php:611
+msgid "Email"
+msgstr "E-mail"
+
+#: includes/class-admin.php:622 includes/class-log-table.php:99
+#: includes/class-log-table.php:158
+msgid "Delete"
+msgstr "Verwijderen"
+
+#: includes/class-admin.php:624 includes/class-log-table.php:156
+msgctxt "action: send the email again"
+msgid "Resend"
+msgstr "Opnieuw verzenden"
+
+#: includes/class-admin.php:629
+msgid "Resending does not include attachments."
+msgstr "Bij opnieuw versturen worden geen bijlagen meegestuurd."
+
+#: includes/class-admin.php:654
+msgid "Enter a valid email address."
+msgstr "Voer een geldig e-mailadres in."
+
+#. translators: %s: site name.
+#: includes/class-admin.php:658
+#, php-format
+msgid "Test email from %s"
+msgstr "Test-e-mail van %s"
+
+#: includes/class-admin.php:659
+msgid ""
+"This is a test email sent by Lean Mail. If you can read it, email delivery "
+"works."
+msgstr ""
+"Dit is een test-e-mail verstuurd door Lean Mail. Als je deze kunt lezen, "
+"werkt de e-mailbezorging."
+
+#. translators: %s: recipient.
+#: includes/class-admin.php:675
+#, php-format
+msgid "Email to %s was logged but not sent: delivery is disabled."
+msgstr ""
+"E-mail aan %s is gelogd maar niet verstuurd: bezorging is uitgeschakeld."
+
+#. translators: 1: recipient, 2: provider name.
+#: includes/class-admin.php:680
+#, php-format
+msgid "Email sent to %1$s via %2$s."
+msgstr "E-mail verstuurd naar %1$s via %2$s."
+
+#. translators: %s: error message.
+#: includes/class-admin.php:683
+#, php-format
+msgid "Sending failed: %s"
+msgstr "Versturen mislukt: %s"
+
+#: includes/class-admin.php:683 includes/class-result.php:59
+msgid "Unknown error."
+msgstr "Onbekende fout."
+
+#: includes/class-admin.php:694
+msgid "This email cannot be resent: its body was not stored."
+msgstr ""
+"Deze e-mail kan niet opnieuw worden verstuurd: de inhoud is niet opgeslagen."
+
+#. translators: %d: number of emails.
+#: includes/class-admin.php:717
+#, php-format
+msgid "%d email deleted."
+msgid_plural "%d emails deleted."
+msgstr[0] "%d e-mail verwijderd."
+msgstr[1] "%d e-mails verwijderd."
+
+#: includes/class-admin.php:727
+msgid "Sorry, you are not allowed to do that."
+msgstr "Je hebt helaas geen toestemming om dat te doen."
+
+#: includes/class-log-table.php:42 includes/class-log.php:257
+msgid "Subject"
+msgstr "Onderwerp"
+
+#: includes/class-log-table.php:46 includes/class-log.php:253
+msgid "Date"
+msgstr "Datum"
+
+#: includes/class-log-table.php:59
+msgid "All"
+msgstr "Alle"
+
+#: includes/class-log-table.php:128
+msgid "No emails logged yet."
+msgstr "Nog geen e-mails gelogd."
+
+#: includes/class-log-table.php:154
+msgid "View"
+msgstr "Bekijken"
+
+#: includes/class-log.php:126
+msgid "Failed"
+msgstr "Mislukt"
+
+#: includes/class-log.php:127
+msgid "Not sent (delivery disabled)"
+msgstr "Niet verstuurd (bezorging uitgeschakeld)"
+
+#: includes/class-log.php:249 includes/class-plugin.php:324
+#: includes/class-plugin.php:338
+msgid "Email log"
+msgstr "E-maillogboek"
+
+#. translators: %s: provider name.
+#: includes/class-plugin.php:150
+#, php-format
+msgid "%s (fallback)"
+msgstr "%s (reserve)"
+
+#: includes/class-plugin.php:190
+msgid "Delivery is disabled (LEAN_MAIL_DISABLE_DELIVERY)."
+msgstr "Bezorging is uitgeschakeld (LEAN_MAIL_DISABLE_DELIVERY)."
+
+#. translators: %s: provider ID.
+#: includes/class-plugin.php:208
+#, php-format
+msgid "Unknown provider \"%s\"."
+msgstr "Onbekende provider \"%s\"."
+
+#: includes/class-plugin.php:212
+msgid "not configured."
+msgstr "niet geconfigureerd."
+
+#. translators: 1: HTTP status code, 2: error message from the API.
+#: includes/class-provider.php:165
+#, php-format
+msgid "HTTP %1$d: %2$s"
+msgstr "HTTP %1$d: %2$s"
+
+#: includes/providers/class-brevo.php:36
+msgid "Brevo"
+msgstr "Brevo"
+
+#. translators: %s: link to the provider's dashboard.
+#: includes/providers/class-brevo.php:46
+#: includes/providers/class-mailgun.php:47
+#: includes/providers/class-postmark.php:46
+#: includes/providers/class-resend.php:46
+#: includes/providers/class-sendgrid.php:46
+#, php-format
+msgid "Create an API key at %s."
+msgstr "Maak een API-sleutel aan op %s."
+
+#: includes/providers/class-brevo.php:57
+#: includes/providers/class-mailgun.php:58
+#: includes/providers/class-mailjet.php:57
+#: includes/providers/class-resend.php:57
+#: includes/providers/class-sendgrid.php:57
+#: includes/providers/class-sparkpost.php:56
+msgid "API key"
+msgstr "API-sleutel"
+
+#: includes/providers/class-mail.php:37
+msgid "PHP mail() (WordPress default)"
+msgstr "PHP mail() (WordPress-standaard)"
+
+#: includes/providers/class-mailgun.php:37
+msgid "Mailgun"
+msgstr "Mailgun"
+
+#: includes/providers/class-mailgun.php:65
+msgid "Sending domain"
+msgstr "Verzenddomein"
+
+#: includes/providers/class-mailgun.php:68
+msgid "For example mg.example.com."
+msgstr "Bijvoorbeeld mg.example.com."
+
+#: includes/providers/class-mailgun.php:71
+#: includes/providers/class-sendgrid.php:64 includes/providers/class-ses.php:66
+#: includes/providers/class-sparkpost.php:63
+msgid "Region"
+msgstr "Regio"
+
+#: includes/providers/class-mailgun.php:76
+#: includes/providers/class-sparkpost.php:68
+msgid "US"
+msgstr "VS"
+
+#: includes/providers/class-mailgun.php:77
+#: includes/providers/class-sparkpost.php:69
+msgid "EU"
+msgstr "EU"
+
+#: includes/providers/class-mailjet.php:36
+msgid "Mailjet"
+msgstr "Mailjet"
+
+#. translators: %s: link to the provider's dashboard.
+#: includes/providers/class-mailjet.php:46
+#, php-format
+msgid "Find your API key and secret key at %s."
+msgstr "Je vindt je API-sleutel en geheime sleutel op %s."
+
+#: includes/providers/class-mailjet.php:62
+msgid "Secret key"
+msgstr "Geheime sleutel"
+
+#: includes/providers/class-postmark.php:36
+msgid "Postmark"
+msgstr "Postmark"
+
+#: includes/providers/class-postmark.php:57
+msgid "Server API token"
+msgstr "Server-API-token"
+
+#: includes/providers/class-postmark.php:64
+msgid "Message stream"
+msgstr "Message stream"
+
+#: includes/providers/class-postmark.php:65
+msgid "Optional. Defaults to \"outbound\" (transactional)."
+msgstr "Optioneel. Standaard is \"outbound\" (transactioneel)."
+
+#: includes/providers/class-resend.php:36
+msgid "Resend"
+msgstr "Resend"
+
+#: includes/providers/class-sendgrid.php:36
+msgid "SendGrid"
+msgstr "SendGrid"
+
+#: includes/providers/class-sendgrid.php:69
+msgid "Global"
+msgstr "Wereldwijd"
+
+#: includes/providers/class-sendgrid.php:70
+msgid "EU (regional subuser)"
+msgstr "EU (regionale subuser)"
+
+#: includes/providers/class-ses.php:36
+msgid "Amazon SES"
+msgstr "Amazon SES"
+
+#: includes/providers/class-ses.php:45
+msgid ""
+"Use an IAM access key allowed to call ses:SendEmail (and ses:SendRawEmail)."
+msgstr ""
+"Gebruik een IAM-toegangssleutel die ses:SendEmail (en ses:SendRawEmail) mag "
+"aanroepen."
+
+#: includes/providers/class-ses.php:56
+msgid "Access key ID"
+msgstr "Toegangssleutel-ID"
+
+#: includes/providers/class-ses.php:60
+msgid "Secret access key"
+msgstr "Geheime toegangssleutel"
+
+#: includes/providers/class-ses.php:70
+msgid "For example eu-central-1."
+msgstr "Bijvoorbeeld eu-central-1."
+
+#: includes/providers/class-smtp.php:38
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/providers/class-smtp.php:49
+msgid "Host"
+msgstr "Host"
+
+#: includes/providers/class-smtp.php:53
+msgid "Port"
+msgstr "Poort"
+
+#: includes/providers/class-smtp.php:58
+msgid "Encryption"
+msgstr "Versleuteling"
+
+#: includes/providers/class-smtp.php:62
+msgid "None"
+msgstr "Geen"
+
+#: includes/providers/class-smtp.php:63
+msgid "SSL (usually port 465)"
+msgstr "SSL (meestal poort 465)"
+
+#: includes/providers/class-smtp.php:64
+msgid "STARTTLS (usually port 587)"
+msgstr "STARTTLS (meestal poort 587)"
+
+#: includes/providers/class-smtp.php:68
+msgid "Auto TLS"
+msgstr "Automatisch TLS"
+
+#: includes/providers/class-smtp.php:71
+msgid "With encryption \"None\", upgrade to TLS when the server offers it."
+msgstr ""
+"Bij versleuteling \"Geen\" overschakelen op TLS als de server dat aanbiedt."
+
+#: includes/providers/class-smtp.php:74
+msgid "Authentication"
+msgstr "Authenticatie"
+
+#: includes/providers/class-smtp.php:78
+msgid "Username"
+msgstr "Gebruikersnaam"
+
+#: includes/providers/class-smtp.php:80
+msgid "Password"
+msgstr "Wachtwoord"
+
+#: includes/providers/class-sparkpost.php:36
+msgid "SparkPost"
+msgstr "SparkPost"
+
+#: includes/providers/class-sparkpost.php:45
+msgid "Use an API key with the \"Transmissions: Read/Write\" permission."
+msgstr "Gebruik een API-sleutel met de rechten \"Transmissions: Read/Write\"."
