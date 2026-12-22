@@ -86,6 +86,13 @@ final class Message {
 	public $text = '';
 
 	/**
+	 * Optional iCalendar alternative supplied by PHPMailer.
+	 *
+	 * @var string
+	 */
+	public $ical = '';
+
+	/**
 	 * Content type for non-HTML mail (text/plain, or a raw multipart type set by the caller).
 	 *
 	 * @var string
@@ -151,6 +158,7 @@ final class Message {
 		$message->from_name  = $mailer->FromName;
 		$message->subject    = $mailer->Subject;
 		$message->charset    = $mailer->CharSet;
+		$message->ical       = $mailer->Ical;
 
 		if ( 'text/html' === strtolower( $mailer->ContentType ) ) {
 			$message->html = $mailer->Body;
@@ -215,6 +223,7 @@ final class Message {
 
 		$mailer->Subject = $this->subject;
 		$mailer->CharSet = $this->charset;
+		$mailer->Ical    = $this->ical;
 		$mailer->AltBody = '';
 		if ( '' !== $this->html ) {
 			$mailer->isHTML( true );
